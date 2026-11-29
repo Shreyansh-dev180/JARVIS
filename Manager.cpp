@@ -8,7 +8,7 @@
 
 //local.h includes: 
 #include "system_automation/temp_cleaner.h"
-#include "system_automation/system_info.h"
+#include "system_automation/system_manager.h"
 #include "command_parser/command_parser.h"
 #include "browser_automation/youtube_agent.h"
 #include "browser_automation/google_search.h"
@@ -109,8 +109,7 @@ int main(){
         }
 
         else if (task_target[0] == "system" && task_target[1] == "info") {
-            Memory_info();
-            Cpu_info();
+            system_automation_manager();
         }
 
         else if (task_target[0] == "start" && task_target[1] == "system monitor") {

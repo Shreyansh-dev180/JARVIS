@@ -58,5 +58,7 @@ void Cpu_info() {
 	else {
 		cout << "Processor Architecture Could'nt be recognised\n";
 	}
+
+	cout << '\n';
 }
 

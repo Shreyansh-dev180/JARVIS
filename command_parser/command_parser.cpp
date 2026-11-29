@@ -55,7 +55,7 @@ void cmd_parser(string& user_command , vector<string>& task_target, string& filt
     }
 
     else {
-        cout << "[SIR]: Command Parsing Module Failed to Recognize the your Command\n";
+        cout << "[SIR]: Command Parsing Module Failed to Recognize the Command\n";
         cout << "[SIR]: Please Try Again\n";
         return;
     }
