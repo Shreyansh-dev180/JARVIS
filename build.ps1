@@ -7,8 +7,13 @@ $sources = @(
     "browser_modules/user_browser_launch.cpp",
     "command_parser/command_parser.cpp",
     "browser_automation/google_search.cpp",
-    "system_automation/system_info.cpp"
+    "system_automation/system_info.cpp",
     "system_automation/system_manager.cpp",
+    "system_automation/system_shutdown.cpp",
+    "system_automation/windows_version.cpp",
+    "system_automation/hostname_module.cpp",
+    "system_automation/list_process_module.cpp",
+    "system_automation/advance_system_info.cpp",
     "system_health_monitor/ram_health.cpp",
     "system_health_monitor/monitor_manager.cpp",
     "system_health_monitor/cpu_health.cpp"
